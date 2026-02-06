@@ -1,0 +1,304 @@
+@charset "UTF-8";
+
+body {
+	background-color: #E0C097;
+	margin: 0;
+}
+
+html {
+	font-size: 62.5%; /* 1rem = 10px */
+}
+
+/* CSS Header */
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.container .header {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	background-color: #5C3D2E;
+}
+
+.container .header .logo-name {
+	display: flex;
+	align-items: center;
+	margin: 1rem auto 1rem 5rem;
+}
+
+/* Logo */
+.container .header .logo-name img {
+	height: 6rem;
+	width: 6rem;
+	border-radius: 100px;
+	margin-right: 1rem;
+}
+
+.container .header .logo-name label {
+	font-size: 4.5rem;
+	color: #B85C38;
+	user-select: none;
+}
+
+/* Menu */
+.container .header nav {
+	display: flex;
+	align-items: center;
+	font-size: 2rem;
+	margin-right: 5rem;
+}
+
+.container .header nav ul {
+	display: flex;
+	list-style: none;
+}
+
+.container .header nav ul li {
+	padding-left: 6rem;
+}
+
+.container .header nav ul li a {
+	text-decoration: none;
+	color: #2D2424;
+}
+
+.container .header nav ul li a:hover {
+	color: #ff6d4d;
+}
+
+/* CSS content */
+.container .content {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: nowrap;
+	width: 100%;
+}
+
+/* Slogan */
+.container .content .slogan {
+	display: flex;
+	flex-direction: column;
+	width: fit-content;
+	align-self: center;
+	align-items: center;
+	margin-top: 15rem;
+}
+
+.container .content .slogan label {
+	font-size: 7rem;
+	color: #2D2424;
+}
+
+/* Search bar */
+.container .content .search-bar form {
+	display: flex;
+	justify-content: center;
+	margin-top: 8rem;
+	overflow: hidden;
+}
+
+.container .content .search-bar form input#bar {
+	font-size: 1.8rem;
+	width: 30rem;
+	height: 4rem;
+	outline: none;
+	border: none;
+	border-radius: 1rem 0 0 1rem;
+	padding-left: 1.5rem;
+	color: #B85C38;
+	border: 2px solid #B85C38;
+	background-color: #FFF4E0;
+}
+
+.container .content .search-bar form input#bar::placeholder {
+	color: #B85C38;
+	opacity: 0.6;
+}
+
+.container .content .search-bar form input#bar:focus::placeholder {
+	color: transparent;
+}
+
+.container .content .search-bar form input#butt {
+	border-radius: 0 1rem 1rem 0;
+	cursor: pointer;
+	background-color: #2D2424;
+	color: #B85C38;
+	font-size: 2rem;
+	padding: 0 2rem;
+}
+
+/* Featured cards */
+.container .content .featured-cards {
+	display: flex;
+	justify-content: center;
+	margin-top: 3rem;
+	gap: 3rem;
+	flex-wrap: wrap;
+}
+
+.container .content .featured-cards .card {
+	/* border: 1px solid black; */
+	display: flex;
+	flex-direction: column;
+	gap: 0.8rem;
+	background-color: #DFD0B8;
+	border-radius: 1rem;
+	width: 30rem;
+}
+
+.container .content .featured-cards .card img {
+	width: 100%;
+	height: 15rem;
+	border-radius: 1rem 1rem 0 0;
+	object-fit: cover;
+}
+
+.container .content .featured-cards .card .name-school {
+	font-size: 2rem;
+	margin-left: 1rem;
+	max-width: 90%;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	font-weight: 900;
+	color: #2D2424;
+}
+
+.container .content .featured-cards .card .address-school {
+	font-size: 1.3rem;
+	margin-left: 1rem;
+	max-width: 90%;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	color: #2D2424;
+}
+
+.container .content .featured-cards .card a {
+	font-size: 1.4rem;
+	border: 1px solid black;
+	align-self: flex-end;
+	text-decoration: none;
+	padding: 0.6rem 2rem;
+	border-radius: 1rem;
+	margin: 0 1rem 1rem 0;
+	background-color: #DCA06D;
+	color: #B85C38;
+	transition: all 0.2s ease;
+}
+
+.container .content .featured-cards .card a:hover {
+	color: #DFD0B8;
+	background-color: #e25c3c;
+	transform: translateY(-0.2rem);
+}
+
+/* ======================= */
+/*        Responsive       */
+/* ======================= */
+
+/* Tablet & nhỏ hơn (≤992px) */
+@media (max-width: 992px) {
+	.container .header {
+		flex-direction: column;
+		align-items: center;
+		padding: 2rem 0;
+	}
+
+	.container .header .logo-name {
+		margin: 1rem 0;
+		justify-content: center;
+	}
+
+	.container .header nav {
+		margin: 1rem 0;
+	}
+
+	.container .header nav ul {
+		flex-direction: column;
+		align-items: center;
+		gap: 1.5rem;
+		padding: 0;
+		margin: 0;
+	}
+
+	.container .header nav ul li {
+		padding-left: 0;
+	}
+
+	.container .content .slogan {
+		margin-top: 10rem;
+		text-align: center;
+	}
+
+	.container .content .slogan label {
+		font-size: 4rem;
+		text-align: center;
+	}
+
+	.container .content .search-bar form {
+		flex-direction: column;
+		align-items: center;
+		gap: 1rem;
+		margin-top: 5rem;
+	}
+
+	.container .content .search-bar form input#bar,
+	.container .content .search-bar form input#butt {
+		width: 80%;
+		border-radius: 1rem;
+	}
+
+	.container .content .search-bar form input#butt {
+		padding: 1rem 0;
+	}
+
+	.container .content .featured-cards {
+		flex-direction: column;
+		align-items: center;
+		gap: 2rem;
+	}
+}
+
+/* Hide toggle by default */
+.menu-toggle {
+	display: none;
+	font-size: 3rem;
+	color: #B85C38;
+	cursor: pointer;
+	margin-right: 2rem;
+}
+
+/* Mobile layout: show toggle, hide nav */
+@media (max-width: 768px) {
+	.menu-toggle {
+		display: block;
+		align-self: center;
+	}
+
+	.container .header nav {
+		display: none;
+		width: 100%;
+		flex-direction: column;
+		align-items: center;
+		background-color: #5C3D2E;
+		padding-bottom: 1rem;
+	}
+
+	.container .header nav.active {
+		display: flex;
+	}
+	
+	.container .header nav ul {
+		flex-direction: column;
+		align-items: center;
+		gap: 1.2rem;
+	}
+
+	.container .header nav ul li {
+		padding: 0;
+	}
+}

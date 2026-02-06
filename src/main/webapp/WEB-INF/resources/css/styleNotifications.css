@@ -1,0 +1,189 @@
+@charset "UTF-8";
+
+body {
+	background-color: #E0C097;
+	margin: 0;
+}
+
+html {
+	font-size: 62.5%;
+	/* 1rem = 10px */
+}
+
+/* CSS Header */
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.container .header {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	background-color: #5C3D2E;
+}
+
+.container .header .logo-name {
+	display: flex;
+	align-items: center;
+	margin: 1rem auto 1rem 5rem;
+}
+
+/* Logo */
+.container .header .logo-name img {
+	height: 6rem;
+	width: 6rem;
+	border-radius: 100px;
+	margin-right: 1rem;
+}
+
+.container .header .logo-name label {
+	font-size: 4.5rem;
+	color: #B85C38;
+	user-select: none;
+}
+
+/* Menu */
+.container .header nav {
+	display: flex;
+	align-items: center;
+	font-size: 2rem;
+	margin-right: 5rem;
+}
+
+.container .header nav ul {
+	display: flex;
+	list-style: none;
+}
+
+.container .header nav ul li {
+	padding-left: 6rem;
+}
+
+.container .header nav ul li a {
+	text-decoration: none;
+	color: #2D2424;
+}
+
+.container .header nav ul li a:hover {
+	color: #ff6d4d;
+}
+
+/* CSS Content */
+.container .content {
+	/* border: 1px solid black; */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 100%;
+	margin: 6rem 6rem 5rem 6rem;
+	min-height: 73.8vh;
+}
+
+.notebook-message {
+	max-width: 900px;
+	align-self: center;
+	padding: 40px 50px;
+	background-color: #fff;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	font-family: 'Patrick Hand', cursive;
+	font-size: 2rem;
+	line-height: 2.4rem;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	background-image: repeating-linear-gradient(to bottom, #ffffff 0px, #ffffff 22px, #ccc
+		23px);
+	background-size: 100% 24px;
+	position: relative;
+}
+
+.notebook-message h2 {
+	font-size: 5rem;
+	margin: 2rem 0 3.4rem;
+	padding-top: 0.5rem;
+	text-align: center;
+	color: #5C3D2E;
+	font-family: 'Patrick Hand', cursive;
+}
+
+.notebook-message p {
+	white-space: pre-line;
+	color: #333;
+}
+
+/* CSS Footer */
+.container .footer {
+	height: 5rem;
+	width: 100%;
+	background-color: #2D2424;
+}
+
+/* --------------------- RESPONSIVE --------------------- */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+    .container .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0;
+    }
+
+    .container .header .logo-name {
+        margin: 1rem 0;
+        justify-content: center;
+    }
+
+    .container .header nav {
+        margin: 1rem 0;
+        font-size: 1.8rem;
+    }
+
+    .container .header nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .container .header nav ul li {
+        padding-left: 0;
+    }
+
+    .container .content {
+        margin: 4rem 2rem 3rem 2rem;
+    }
+
+    .notebook-message {
+        padding: 30px 30px;
+        font-size: 1.8rem;
+        line-height: 2.2rem;
+    }
+
+    .notebook-message h2 {
+        font-size: 4rem;
+    }
+}
+
+/* Mobile (<= 600px) */
+@media (max-width: 600px) {
+    .container .header .logo-name label {
+        font-size: 3.5rem;
+    }
+
+    .container .header nav {
+        font-size: 1.6rem;
+    }
+
+    .notebook-message {
+        padding: 20px 20px;
+        font-size: 1.6rem;
+        line-height: 2rem;
+    }
+
+    .notebook-message h2 {
+        font-size: 3.2rem;
+    }
+
+    .container .footer {
+        font-size: 1.2rem;
+    }
+}

@@ -1,0 +1,454 @@
+@charset "UTF-8";
+
+body {
+	background-color: #E0C097;
+	margin: 0;
+}
+
+html {
+	font-size: 62.5%;
+	/* 1rem = 10px */
+}
+
+/* CSS Header */
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.container .header {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	background-color: #5C3D2E;
+}
+
+.container .header .logo-name {
+	display: flex;
+	align-items: center;
+	margin: 1rem auto 1rem 5rem;
+}
+
+/* Logo */
+.container .header .logo-name img {
+	height: 6rem;
+	width: 6rem;
+	border-radius: 100px;
+	margin-right: 1rem;
+}
+
+.container .header .logo-name label {
+	font-size: 4.5rem;
+	color: #B85C38;
+	user-select: none;
+}
+
+/* Menu */
+.container .header nav {
+	display: flex;
+	align-items: center;
+	font-size: 2rem;
+	margin-right: 5rem;
+}
+
+.container .header nav ul {
+	display: flex;
+	list-style: none;
+}
+
+.container .header nav ul li {
+	padding-left: 6rem;
+}
+
+.container .header nav ul li a {
+	text-decoration: none;
+	color: #2D2424;
+}
+
+.container .header nav ul li a:hover {
+	color: #ff6d4d;
+}
+
+/* CSS Content */
+.container .content {
+	/* border: 1px solid black; */
+	display: flex;
+	justify-content: space-between;
+	gap: 5rem;
+	width: 100%;
+	margin: 6rem 6rem 5rem 6rem;
+	min-height: 73.8vh;
+}
+
+.container .content .filter-box {
+	width: 30rem;
+	height: 50rem;
+	flex-shrink: 0;
+}
+
+.container .content .school-list {
+	flex: 1;
+}
+
+/* Filter */
+.container .content .filter-box {
+	/* border: 1px solid black; */
+	display: flex;
+	flex-direction: column;
+	background-color: #F2F2F2;
+	border-radius: 10px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	border: 1px solid #C2A98A;
+}
+
+.container .content .filter-box .title-filter {
+	align-self: center;
+	margin-top: 1rem;
+	font-size: 3rem;
+	font-weight: 900;
+	color: #2D2424;
+}
+
+/* Address select */
+.container .content .filter-box form {
+	margin: 2rem;
+	font-size: 2rem;
+	line-height: 4rem;
+}
+
+.container .content .filter-box form label {
+	color: #2D2424;
+}
+
+.container .content .filter-box form select {
+	width: 100%;
+	padding: 1rem;
+	font-size: 1.8rem;
+	border-radius: 8px;
+	background-color: #FFF4E0;
+	color: #2D2424;
+	outline: none;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Radio */
+.container .content .filter-box form input[type="radio"] {
+	accent-color: #B85C38;
+	width: 1.6rem;
+	height: 1.6rem;
+	margin-right: 0.8rem;
+	cursor: pointer;
+}
+
+.container .content .filter-box form span {
+	color: #B85C38;
+	font-size: 1.8rem;
+	font-style: italic;
+	user-select: none;
+}
+
+.container .content .filter-box form input[type="submit"] {
+	font-family: 'Times New Roman', Times, serif;
+	display: block;
+	margin: 0 auto;
+	padding: 0.5rem 2rem;
+	font-size: 2rem;
+	background-color: #D7B98A;
+	color: #5C3D2E;
+	border: 1px solid black;
+	border-radius: 6px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.container .content .filter-box form input[type="submit"]:hover {
+	transform: translateY(-4px) scale(1.02);
+	border-color: #8b5c2e;
+	background-color: #2D2424;
+	color: rgb(160, 155, 155);
+	box-shadow: 0 10px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Cards */
+.container .content .school-list {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.container .content .school-list p {
+	text-align: center;
+	font-size: 2rem;
+	padding-top: 1rem;
+	color: #2D2424;
+}
+
+.container .content .school-list .card {
+	/* border: 1px solid black; */
+	display: flex;
+	border-radius: 10px;
+	background-color: #DFD0B8;
+	width: 101rem;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+	transition: box-shadow 0.3s ease;
+	border: 1px solid #C2A98A;
+}
+
+.container .content .school-list .card img {
+	margin: 2rem;
+	width: 30rem;
+	height: 20rem;
+	border-radius: 10px;
+	object-fit: fill;
+	flex-shrink: 0;
+	user-select: none;
+}
+
+.container .content .school-list .card .info {
+	/* border: 1px solid black; */
+	display: flex;
+	flex-direction: column;
+	line-height: 3rem;
+	margin: 4rem 2rem 2rem 0;
+	width: 100%;
+}
+
+.container .content .school-list .card .info .school-name {
+	font-size: 3rem;
+	color: #2D2424;
+	white-space: nowrap;
+	/* không xuống dòng */
+	overflow: hidden;
+	/* ẩn phần bị tràn */
+	text-overflow: ellipsis;
+	/* hiện dấu ... */
+	display: inline-block;
+	/* chuyển từ inline => inline-block để áp dụng được ellipsis */
+	max-width: 60rem;
+	/* giới hạn chiều rộng */
+}
+
+.container .content .school-list .card .info .school-address {
+	font-size: 1.8rem;
+	color: #2D2424;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: inline-block;
+	max-width: 60rem;
+}
+
+.container .content .school-list .card .info .school-ownship {
+	font-size: 1.5rem;
+	color: #B85C38;
+}
+
+.container .content .school-list .card .info a {
+	border: 1px solid black;
+	align-self: flex-end;
+	text-decoration: none;
+	color: #B85C38;
+	background-color: #DCA06D;
+	font-size: 2rem;
+	padding: 0.5rem 2.5rem;
+	border-radius: 10px;
+	margin-top: auto;
+	transition: all 0.2s ease;
+}
+
+.container .content .school-list .card .info a:hover {
+	color: #DFD0B8;
+	background-color: #e25c3c;
+	transform: translateY(-0.2rem);
+}
+
+/* Page Controls */
+.container .content .school-list .page-controls {
+	display: flex;
+	align-self: flex-end;
+	justify-content: center;
+	gap: 2rem;
+	font-size: 4rem;
+}
+
+.container .content .school-list .page-controls a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 5rem;
+	height: 5rem;
+	font-size: 2.4rem;
+	border-radius: 50%;
+	background-color: #DCA06D;
+	color: #fff;
+	text-decoration: none;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	transition: all 0.3s ease;
+	border: 2px solid transparent;
+}
+
+.container .content .school-list .page-controls a:hover {
+	background-color: #B85C38;
+	color: #FFF4E0;
+	transform: translateY(-0.3rem);
+	border-color: #FFF4E0;
+	box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.container .content .school-list .page-controls a:active {
+	transform: scale(0.95);
+}
+
+.container .content .school-list .page-controls span {
+	font-size: 3rem;
+	align-self: center;
+	color: #2D2424;
+}
+
+/* CSS Footer */
+.container .footer {
+	height: 5rem;
+	width: 100%;
+	background-color: #2D2424;
+}
+
+/* Giao diện Select2 giống với select gốc */
+.select2-container--default .select2-selection--single {
+	display: flex;
+	align-items: center;
+	padding: 0 1rem;
+	font-size: 1.8rem;
+	height: 3.8rem;
+	background-color: #FFF4E0;
+	color: #2D2424;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+	cursor: pointer;
+}
+
+/* Mũi tên chọn */
+.select2-container--default .select2-selection--single .select2-selection__arrow
+	{
+	height: 100%;
+	right: 1rem;
+	top: 0;
+}
+
+/* Khi dropdown mở */
+.select2-container--open .select2-dropdown {
+	border: 1px solid #C2A98A;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+/* Danh sách options bên trong */
+.select2-container--default .select2-results>.select2-results__options {
+	max-height: 200px; /* Giới hạn dropdown */
+	overflow-y: auto;
+	font-size: 1.6rem;
+	background-color: #FFF4E0;
+	color: #2D2424;
+}
+
+/* Hover trên option */
+.select2-container--default .select2-results__option--highlighted[aria-selected]
+	{
+	background-color: #e2cbb5;
+	color: #2D2424;
+}
+
+/* Option đang được chọn */
+.select2-container--default .select2-results__option[aria-selected="true"]
+	{
+	background-color: #d4b18c;
+	color: #2D2424;
+}
+
+/* Placeholder */
+.select2-container--default .select2-selection--single .select2-selection__placeholder
+	{
+	color: #A57C5A;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+	.container .content {
+		margin: 4rem;
+		gap: 3rem;
+	}
+	.container .content .school-list .card {
+		width: 100%;
+		flex-direction: column;
+		align-items: center;
+	}
+	.container .content .school-list .card img {
+		width: 90%;
+		height: auto;
+	}
+	.container .content .school-list .card .info {
+		margin: 2rem;
+		align-items: center;
+		text-align: center;
+	}
+}
+
+@media (max-width: 992px) {
+	.container .header nav ul {
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+		padding: 1rem 0;
+		background-color: #5C3D2E;
+	}
+	.container .header nav ul li {
+		padding: 1rem 0;
+	}
+	.container .content {
+		flex-direction: column;
+		margin: 2rem;
+	}
+	.container .content .filter-box {
+		width: 100%;
+		margin-bottom: 3rem;
+	}
+}
+
+@media (max-width: 768px) {
+	html {
+		font-size: 55%;
+	}
+	.container .header .logo-name label {
+		font-size: 3rem;
+	}
+	.container .content .school-list .card .info .school-name,
+	.container .content .school-list .card .info .school-address {
+		max-width: 90%;
+	}
+}
+
+@media (max-width: 576px) {
+	.container .header {
+		flex-direction: column;
+		align-items: center;
+	}
+	.container .header nav {
+		margin: 0;
+		width: 100%;
+	}
+	.container .header .logo-name {
+		justify-content: center;
+		margin: 1rem 0;
+	}
+	.container .content .filter-box form input[type="submit"] {
+		width: 100%;
+	}
+	.container .content .school-list .page-controls {
+		flex-direction: column;
+		gap: 1rem;
+	}
+}
